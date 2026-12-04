@@ -49,6 +49,9 @@ Evidencia del ciclo TDD
 
 Se escribieron las 60 pruebas de test/ antes que el código. Al correr flutter test, falla porque lib/dominio/... todavía no existe.
 
+![](capturas/error_01_rojo_no_compila.png)
+
+
 2. Error de lógica atrapado por una prueba.
 
 Primero se programó porcentaje() de la forma "ingenua", sin redondear:
